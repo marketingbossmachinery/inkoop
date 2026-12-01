@@ -599,7 +599,7 @@
         .card:hover {
             transform: translateY(-3px);
             border-top-color: var(--boss-red);
-            z-index: 20;
+            z-index: 100;
         }
 
         .card.glow-green { border-color: #28a745; box-shadow: 0 0 15px rgba(40,167,69,0.35); }
@@ -628,6 +628,7 @@
             border-top-left-radius: 6px;
             border-top-right-radius: 6px;
             overflow: visible;
+            z-index: 1;
         }
 
         .card-image-placeholder {
@@ -970,7 +971,7 @@
             border-radius: 8px;
             padding: 12px 14px;
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
-            z-index: 999;
+            z-index: 9999;
             transform: translateY(4px);
             transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
             white-space: normal;
@@ -993,6 +994,7 @@
             visibility: visible;
             opacity: 1;
             pointer-events: auto;
+            z-index: 1000;
             transform: translateY(0);
         }
 
