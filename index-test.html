@@ -1648,9 +1648,9 @@
         function formatEuroAmount(val) {
             if (val === null || val === undefined) return '';
             let raw = String(val).trim();
-            if (!raw) return '';
+            if (raw === '') return '';
             let cleaned = raw.replace(/[€\s]/g, '');
-            if (/^\d+([.,]\d+)?$/.test(cleaned)) {
+            if (/^-?\d+([.,]\d+)?$/.test(cleaned)) {
                 let num = parseFloat(cleaned.replace(',', '.'));
                 if (!isNaN(num)) {
                     return '€' + Math.round(num).toLocaleString('nl-NL');
@@ -2368,15 +2368,24 @@
             const rawAa = getExactKeyValue(row, ['Veiling kosten', 'Veiling_kosten', 'Veilingkosten']);
             const rawAb = getExactKeyValue(row, ['Veiling kosten 2', 'Veiling_kosten_2', 'Veilingkosten 2']);
 
-            const acStr = rawAc !== null && rawAc !== undefined ? String(rawAc).trim() : '';
-            const aaStr = rawAa !== null && rawAa !== undefined ? String(rawAa).trim() : '';
-            const abStr = rawAb !== null && rawAb !== undefined ? String(rawAb).trim() : '';
-
-            if (!acStr || acStr === '0' || acStr === '€0' || acStr === '€ 0') {
+            // Alleen tonen als Kolom AC in de JSON expliciet gevuld is (dus niet leeg: "", null of undefined)
+            if (rawAc === null || rawAc === undefined) {
+                return '';
+            }
+            const acStr = String(rawAc).trim();
+            if (acStr === '') {
                 return '';
             }
 
-            const formattedAc = formatEuroAmount(acStr);
+            const aaStr = rawAa !== null && rawAa !== undefined ? String(rawAa).trim() : '';
+            const abStr = rawAb !== null && rawAb !== undefined ? String(rawAb).trim() : '';
+
+            // Controleer of expliciet 0 is ingevuld in de JSON
+            const numericClean = acStr.replace(/[€\s]/g, '').replace(',', '.');
+            const parsedNum = parseFloat(numericClean);
+            const isZeroCost = (!isNaN(parsedNum) && parsedNum === 0);
+
+            const formattedAc = isZeroCost ? '€0' : formatEuroAmount(acStr);
             const hasExtraInfo = (aaStr !== '' || abStr !== '');
 
             let popoverRowsHtml = '';
@@ -2399,7 +2408,7 @@
             if (!hasExtraInfo) {
                 popoverRowsHtml = `
                     <div class="auction-popover-row">
-                        <span class="auction-popover-val" style="color:#a1a1aa;">Geschatte totale veilingkosten (opgeld / administratiekosten).</span>
+                        <span class="auction-popover-val" style="color:#a1a1aa;">${isZeroCost ? '€0 veilingkosten ingevuld (geen kopersopgeld).' : 'Geschatte totale veilingkosten (opgeld / administratiekosten).'}</span>
                     </div>
                 `;
             }
@@ -2409,7 +2418,7 @@
                     <div class="auction-costs-trigger" tabindex="0">
                         <span class="auction-percent-icon" title="Veilingkosten totaal">${svgPercentIcon}</span>
                         <span class="auction-costs-amount">${escapeHtml(formattedAc)}</span>
-                        ${hasExtraInfo ? '<span class="auction-costs-info-badge">i</span>' : ''}
+                        ${(hasExtraInfo || isZeroCost) ? '<span class="auction-costs-info-badge">i</span>' : ''}
                     </div>
                     <div class="auction-costs-popover" role="tooltip">
                         <div class="auction-popover-header">
