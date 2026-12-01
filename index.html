@@ -585,7 +585,7 @@
         .card {
             background: #fff;
             border-radius: 6px;
-            overflow: hidden;
+            overflow: visible;
             box-shadow: 0 3px 10px rgba(0,0,0,0.06);
             position: relative;
             display: flex;
@@ -599,6 +599,7 @@
         .card:hover {
             transform: translateY(-3px);
             border-top-color: var(--boss-red);
+            z-index: 100;
         }
 
         .card.glow-green { border-color: #28a745; box-shadow: 0 0 15px rgba(40,167,69,0.35); }
@@ -627,6 +628,7 @@
             border-top-left-radius: 6px;
             border-top-right-radius: 6px;
             overflow: visible;
+            z-index: 1;
         }
 
         .card-image-placeholder {
@@ -637,6 +639,8 @@
             color: #888;
             font-size: 13px;
             font-weight: bold;
+            border-top-left-radius: 6px;
+            border-top-right-radius: 6px;
         }
 
         .feedback-actions {
@@ -878,6 +882,169 @@
             text-overflow: ellipsis;
             white-space: nowrap;
             text-align: left;
+        }
+
+        /* --- VEILINGKOSTEN RIJ & HOVER LIGHTBOX POP-UP --- */
+        .auction-costs-box {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            max-width: 100%;
+            justify-content: flex-start;
+            text-align: left;
+            z-index: 500;
+            cursor: help;
+        }
+
+        .auction-costs-trigger {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 2px 7px 2px 2px;
+            border-radius: 4px;
+            transition: background-color 0.15s, color 0.15s;
+        }
+
+        .auction-costs-box:hover .auction-costs-trigger {
+            background-color: #fff1f2;
+            color: var(--boss-black);
+        }
+
+        .auction-percent-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 18px;
+            height: 18px;
+            border-radius: 4px;
+            background-color: #fee2e2;
+            color: var(--boss-red);
+            border: 1px solid #fecaca;
+            flex-shrink: 0;
+        }
+
+        .auction-percent-icon svg {
+            width: 11px;
+            height: 11px;
+        }
+
+        .auction-costs-amount {
+            font-weight: 700;
+            color: var(--text-dark);
+            white-space: nowrap;
+        }
+
+        .auction-costs-info-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #e2e8f0;
+            color: #475569;
+            font-size: 10px;
+            font-weight: 900;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .auction-costs-box:hover .auction-costs-info-badge {
+            background: var(--boss-red);
+            color: #ffffff;
+        }
+
+        .auction-costs-popover {
+            visibility: hidden;
+            opacity: 0;
+            pointer-events: none;
+            position: absolute;
+            bottom: calc(100% + 10px);
+            left: 0;
+            width: 270px;
+            max-width: 85vw;
+            background: #18181b;
+            color: #f4f4f5;
+            border: 1px solid #3f3f46;
+            border-top: 3px solid var(--boss-red);
+            border-radius: 8px;
+            padding: 12px 14px;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+            z-index: 9999;
+            transform: translateY(4px);
+            transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+            white-space: normal;
+            line-height: 1.4;
+            cursor: default;
+        }
+
+        .auction-costs-popover::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 22px;
+            border-width: 6px;
+            border-style: solid;
+            border-color: #18181b transparent transparent transparent;
+        }
+
+        .auction-costs-box:hover .auction-costs-popover,
+        .auction-costs-box:focus-within .auction-costs-popover {
+            visibility: visible;
+            opacity: 1;
+            pointer-events: auto;
+            z-index: 1000;
+            transform: translateY(0);
+        }
+
+        .auction-popover-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            padding-bottom: 7px;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #2e2e32;
+            font-size: 11px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            color: #ffffff;
+        }
+
+        .auction-popover-total-pill {
+            background: var(--boss-red);
+            color: #ffffff;
+            padding: 2px 7px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 900;
+        }
+
+        .auction-popover-row {
+            margin-bottom: 7px;
+            font-size: 12px;
+        }
+
+        .auction-popover-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .auction-popover-label {
+            display: block;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #a1a1aa;
+            margin-bottom: 2px;
+        }
+
+        .auction-popover-val {
+            display: block;
+            color: #fafafa;
+            font-size: 12px;
+            word-break: break-word;
         }
 
         .card-location a.maps-link {
@@ -1245,6 +1412,7 @@
         const svgThumbDown = `<svg width="15" height="15" viewBox="0 0 24 24" fill="#dc3545"><path d="M22 4h-2v12h2V4zm-20 9c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 22l5.59-5.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2z"/></svg>`;
         const svgThreeStars = `<svg viewBox="0 0 24 24" fill="#ffffff"><path d="M12 2l2.4 7.4h7.6l-6.2 4.5 2.4 7.4-6.2-4.5-6.2 4.5 2.4-7.4-6.2-4.5h7.6z"/></svg>`;
         const svgGlobeIcon = `<svg class="flag-globe-icon-sm" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>`;
+        const svgPercentIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>`;
 
         const FLAG_TO_COUNTRY_LABEL = {
             'nl.png': 'Nederland', 'be.png': 'België', 'de.png': 'Duitsland', 'fr.png': 'Frankrijk',
@@ -1275,7 +1443,6 @@
             }
             if (paramQ) {
                 const qLower = paramQ.trim().toLowerCase();
-                // Alleen als q exact of bijna exact een landnaam is, op land filteren i.p.v. tekstueel zoeken
                 const possibleFlag = extractFlagFile(qLower);
                 if (possibleFlag && FLAG_TO_COUNTRY_LABEL[possibleFlag] && FLAG_TO_COUNTRY_LABEL[possibleFlag].toLowerCase() === qLower) {
                     return possibleFlag;
@@ -1328,7 +1495,6 @@
             if (resolvedFlag) {
                 selectedFlagFilter = resolvedFlag;
                 updateActiveFlagButton();
-                // Als q gelijk was aan de landnaam, hoeft het niet dubbel als vrije tekstfilter te staan
                 if (paramQ && FLAG_TO_COUNTRY_LABEL[resolvedFlag]?.toLowerCase() === paramQ.trim().toLowerCase()) {
                     const searchInput = document.getElementById('searchInput');
                     if (searchInput) searchInput.value = '';
@@ -1466,6 +1632,31 @@
                 }
             }
             return '';
+        }
+
+        function getExactKeyValue(row, possibleKeys) {
+            for (let k of possibleKeys) {
+                for (let actualKey of Object.keys(row)) {
+                    if (actualKey.trim().toLowerCase() === k.toLowerCase()) {
+                        return row[actualKey];
+                    }
+                }
+            }
+            return '';
+        }
+
+        function formatEuroAmount(val) {
+            if (val === null || val === undefined) return '';
+            let raw = String(val).trim();
+            if (raw === '') return '';
+            let cleaned = raw.replace(/[€\s]/g, '');
+            if (/^-?\d+([.,]\d+)?$/.test(cleaned)) {
+                let num = parseFloat(cleaned.replace(',', '.'));
+                if (!isNaN(num)) {
+                    return '€' + Math.round(num).toLocaleString('nl-NL');
+                }
+            }
+            return raw.startsWith('€') ? raw : '€' + raw;
         }
 
         function isAiPickItem(row) {
@@ -1811,7 +2002,6 @@
                 return 'it.png';
             }
 
-            // Bekende Amerikaanse staten / steden mee-herkennen als VS
             const usHints = [
                 'texas', 'california', 'florida', 'ohio', 'illinois', 'indiana', 'michigan',
                 'pennsylvania', 'georgia', 'north carolina', 'tennessee', 'wisconsin', 'minnesota',
@@ -1993,7 +2183,6 @@
             const isAuctionTab = (currentTab === 'auctions');
             const isStockTab = (currentTab === 'voorraad');
 
-            // Tel alle landen binnen de huidige tab/filters (maar negeer selectedFlagFilter zodat alle landen zichtbaar blijven om naar te wisselen)
             dataSource.forEach(row => {
                 if (matchesOtherFilters(row, isAuctionTab, isStockTab, true)) {
                     if (row['Locatie']) {
@@ -2174,6 +2363,74 @@
         }
         setInterval(checkLiveAuctionPrices, 30000);
 
+        function buildAuctionCostsHtml(row) {
+            const rawAc = getExactKeyValue(row, ['Veiling kosten totaal', 'Veiling_kosten_totaal', 'Veilingkosten totaal']);
+            const rawAa = getExactKeyValue(row, ['Veiling kosten', 'Veiling_kosten', 'Veilingkosten']);
+            const rawAb = getExactKeyValue(row, ['Veiling kosten 2', 'Veiling_kosten_2', 'Veilingkosten 2']);
+
+            // Alleen tonen als Kolom AC in de JSON expliciet gevuld is (dus niet leeg: "", null of undefined)
+            if (rawAc === null || rawAc === undefined) {
+                return '';
+            }
+            const acStr = String(rawAc).trim();
+            if (acStr === '') {
+                return '';
+            }
+
+            const aaStr = rawAa !== null && rawAa !== undefined ? String(rawAa).trim() : '';
+            const abStr = rawAb !== null && rawAb !== undefined ? String(rawAb).trim() : '';
+
+            // Controleer of expliciet 0 is ingevuld in de JSON
+            const numericClean = acStr.replace(/[€\s]/g, '').replace(',', '.');
+            const parsedNum = parseFloat(numericClean);
+            const isZeroCost = (!isNaN(parsedNum) && parsedNum === 0);
+
+            const formattedAc = isZeroCost ? '€0' : formatEuroAmount(acStr);
+            const hasExtraInfo = (aaStr !== '' || abStr !== '');
+
+            let popoverRowsHtml = '';
+            if (aaStr) {
+                popoverRowsHtml += `
+                    <div class="auction-popover-row">
+                        <span class="auction-popover-label">Opgeld / Veilingkosten</span>
+                        <span class="auction-popover-val">${escapeHtml(aaStr)}</span>
+                    </div>
+                `;
+            }
+            if (abStr) {
+                popoverRowsHtml += `
+                    <div class="auction-popover-row">
+                        <span class="auction-popover-label">Staffel & Voorwaarden</span>
+                        <span class="auction-popover-val">${escapeHtml(abStr)}</span>
+                    </div>
+                `;
+            }
+            if (!hasExtraInfo) {
+                popoverRowsHtml = `
+                    <div class="auction-popover-row">
+                        <span class="auction-popover-val" style="color:#a1a1aa;">${isZeroCost ? '€0 veilingkosten ingevuld (geen kopersopgeld).' : 'Geschatte totale veilingkosten (opgeld / administratiekosten).'}</span>
+                    </div>
+                `;
+            }
+
+            return `
+                <div class="auction-costs-box" onclick="event.stopPropagation();">
+                    <div class="auction-costs-trigger" tabindex="0">
+                        <span class="auction-percent-icon" title="Veilingkosten totaal">${svgPercentIcon}</span>
+                        <span class="auction-costs-amount">${escapeHtml(formattedAc)}</span>
+                        ${(hasExtraInfo || isZeroCost) ? '<span class="auction-costs-info-badge">i</span>' : ''}
+                    </div>
+                    <div class="auction-costs-popover" role="tooltip">
+                        <div class="auction-popover-header">
+                            <span>Veilingkosten totaal</span>
+                            <span class="auction-popover-total-pill">${escapeHtml(formattedAc)}</span>
+                        </div>
+                        ${popoverRowsHtml}
+                    </div>
+                </div>
+            `;
+        }
+
         function renderGrid() {
             syncUrlQueryParams();
 
@@ -2353,7 +2610,10 @@
                 }
 
                 let transportCost = row['Geschatte vervoerskosten (AI)'] || row['Transportprijs'] || row['Transport'] || '';
-                let transportHtml = transportCost ? `<div class="transport-info-box">🚚 <span>€${escapeHtml(transportCost)}</span></div>` : '';
+                let transportHtml = transportCost ? `<div class="transport-info-box">🚚 <span>${escapeHtml(formatEuroAmount(transportCost))}</span></div>` : '';
+
+                // Direct onder de vervoerskosten: Kolom AC (%) met hover pop-up lightbox voor AA & AB
+                let auctionCostsHtml = (!isOwnStock) ? buildAuctionCostsHtml(row) : '';
 
                 let sellerName = row['Verkopende partij'] || row['Verkoper'] || row['seller'] || '';
                 let sellerHtml = '';
@@ -2361,11 +2621,12 @@
                     sellerHtml = `<div class="card-seller" title="${escapeHtml(sellerName)}">🏢 <span>${escapeHtml(sellerName)}</span></div>`;
                 }
 
-                if (locationHtml || transportHtml || sellerHtml) {
+                if (locationHtml || transportHtml || auctionCostsHtml || sellerHtml) {
                     metaInfoHtml = `
                         <div class="card-meta-info">
                             ${locationHtml}
                             ${transportHtml}
+                            ${auctionCostsHtml}
                             ${sellerHtml}
                         </div>
                     `;
