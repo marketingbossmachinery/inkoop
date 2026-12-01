@@ -3508,7 +3508,7 @@
   "Geschatte vervoerskosten (AI)": "600",
   "Veiling kosten": "12.00%",
   "Veiling kosten 2": "Kopercommissie Retrade (Schatting)",
-  "Veiling kosten totaal": "144"
+  "Veiling kosten totaal": "96"
 },{
   "Platform": "Retrade (veilingen)",
   "Merk": "Volvo",
@@ -5306,7 +5306,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
-  "Veiling kosten totaal": "396"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Klaravik (veilingen)",
   "Merk": "Wacker Neuson",
@@ -11019,7 +11019,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "JCB",
@@ -11251,7 +11251,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "JCB",
@@ -11280,7 +11280,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Case",
@@ -11309,7 +11309,7 @@
   "Geschatte vervoerskosten (AI)": "3100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2698"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Case",
@@ -11338,7 +11338,7 @@
   "Geschatte vervoerskosten (AI)": "3100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2843"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "New Holland",
@@ -11367,7 +11367,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2358"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "New Holland",
@@ -11628,7 +11628,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1776"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Ammann",
@@ -12005,7 +12005,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -12092,7 +12092,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2213"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -12179,7 +12179,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2455"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -12208,7 +12208,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3037"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Ammann",
@@ -12295,7 +12295,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2358"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -12324,7 +12324,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Dieci",
@@ -12440,7 +12440,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1728"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Manitou",
@@ -12498,7 +12498,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2261"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Merlo",
@@ -12556,7 +12556,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1679"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -13426,7 +13426,7 @@
   "Geschatte vervoerskosten (AI)": "2000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1970"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Doosan",
@@ -13455,7 +13455,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Dynlift",
@@ -13571,7 +13571,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -13600,7 +13600,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2213"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -13919,7 +13919,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3425"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "JCB",
@@ -13977,7 +13977,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2450"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Merlo",
@@ -14122,7 +14122,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2552"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Bomag",
@@ -14296,7 +14296,7 @@
   "Geschatte vervoerskosten (AI)": "3000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2552"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -14325,7 +14325,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2212"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -14354,7 +14354,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3200"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -14586,7 +14586,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2261"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Bobcat",
@@ -15485,7 +15485,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3037"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hamm",
@@ -15659,7 +15659,7 @@
   "Geschatte vervoerskosten (AI)": "3400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -15688,7 +15688,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -15717,7 +15717,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Wirtgen",
@@ -15862,7 +15862,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1550"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Bomag",
@@ -15978,7 +15978,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2300"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Ausa",
@@ -16355,7 +16355,7 @@
   "Geschatte vervoerskosten (AI)": "1300",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2000"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Weycor",
@@ -16413,7 +16413,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2358"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -16471,7 +16471,7 @@
   "Geschatte vervoerskosten (AI)": "2900",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1388"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -16500,7 +16500,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2700"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -16674,7 +16674,7 @@
   "Geschatte vervoerskosten (AI)": "3500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Manitou",
@@ -16732,7 +16732,7 @@
   "Geschatte vervoerskosten (AI)": "6500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Roadway",
@@ -16906,7 +16906,7 @@
   "Geschatte vervoerskosten (AI)": "2600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1873"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -17080,7 +17080,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2067"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Manitou",
@@ -17109,7 +17109,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2650"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Manitou",
@@ -17138,7 +17138,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2261"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -17167,7 +17167,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Doosan",
@@ -17312,7 +17312,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2700"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -17341,7 +17341,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -17370,7 +17370,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hitachi",
@@ -17399,7 +17399,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2698"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Bomag",
@@ -17457,7 +17457,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2843"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -17486,7 +17486,7 @@
   "Geschatte vervoerskosten (AI)": "3000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -17573,7 +17573,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "JLG",
@@ -17631,7 +17631,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -17660,7 +17660,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1679"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Wacker Neuson",
@@ -17747,7 +17747,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2455"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Dynapac",
@@ -17834,7 +17834,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1388"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -17892,7 +17892,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2210"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -17921,7 +17921,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -17950,7 +17950,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2407"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hyundai",
@@ -18037,7 +18037,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1873"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Komatzu",
@@ -18066,7 +18066,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2067"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -18095,7 +18095,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1728"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Dynapac",
@@ -18153,7 +18153,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2843"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Kobelco",
@@ -18182,7 +18182,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3180"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Yanmar",
@@ -18211,7 +18211,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2552"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Merlo",
@@ -18327,7 +18327,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hyundai",
@@ -18356,7 +18356,7 @@
   "Geschatte vervoerskosten (AI)": "2800",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2746"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hyundai",
@@ -18385,7 +18385,7 @@
   "Geschatte vervoerskosten (AI)": "2800",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2552"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Wacker Neuson",
@@ -18443,7 +18443,7 @@
   "Geschatte vervoerskosten (AI)": "3000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3668"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -18530,7 +18530,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -18675,7 +18675,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2164"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Dynapac",
@@ -18733,7 +18733,7 @@
   "Geschatte vervoerskosten (AI)": "3000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3813"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Komatsu",
@@ -18762,7 +18762,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3668"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -18791,7 +18791,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Bobcat",
@@ -18936,7 +18936,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1485"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -18965,7 +18965,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hamm",
@@ -19023,7 +19023,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -19081,7 +19081,7 @@
   "Geschatte vervoerskosten (AI)": "3500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Wacker Neuson",
@@ -19226,7 +19226,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -19313,7 +19313,7 @@
   "Geschatte vervoerskosten (AI)": "2800",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -19342,7 +19342,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1970"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hitachi",
@@ -19371,7 +19371,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Kramer",
@@ -19516,7 +19516,7 @@
   "Geschatte vervoerskosten (AI)": "1300",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2350"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Bergmann",
@@ -19574,7 +19574,7 @@
   "Geschatte vervoerskosten (AI)": "3100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2455"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Cat",
@@ -19661,7 +19661,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3183"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Bobcat",
@@ -19748,7 +19748,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1873"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Komatsu",
@@ -19777,7 +19777,7 @@
   "Geschatte vervoerskosten (AI)": "3100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1679"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -20067,7 +20067,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Volvo",
@@ -20299,7 +20299,7 @@
   "Geschatte vervoerskosten (AI)": "2300",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2843"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hyundai",
@@ -20328,7 +20328,7 @@
   "Geschatte vervoerskosten (AI)": "2300",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2940"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Hyundai",
@@ -20357,7 +20357,7 @@
   "Geschatte vervoerskosten (AI)": "2300",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3183"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -20415,7 +20415,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2261"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -20444,7 +20444,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2746"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Wacker",
@@ -20473,7 +20473,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2400"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Takeuchi",
@@ -20502,7 +20502,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2750"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Mecalac",
@@ -20647,7 +20647,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3180"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Liebherr",
@@ -20676,7 +20676,7 @@
   "Geschatte vervoerskosten (AI)": "2700",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2358"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Faresin",
@@ -20908,7 +20908,7 @@
   "Geschatte vervoerskosten (AI)": "2800",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3425"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Komatsu",
@@ -20937,7 +20937,7 @@
   "Geschatte vervoerskosten (AI)": "2900",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "3850"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "JCB",
@@ -21082,7 +21082,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1582"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Doosan",
@@ -21111,7 +21111,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1450"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Doosan",
@@ -21140,7 +21140,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1750"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Benford",
@@ -21198,7 +21198,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1970"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Komatsu",
@@ -21227,7 +21227,7 @@
   "Geschatte vervoerskosten (AI)": "3100",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1970"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Fymas Auctions (veilingen)",
   "Merk": "Volvo",
@@ -21285,7 +21285,7 @@
   "Geschatte vervoerskosten (AI)": "3400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "2698"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Ausa",
@@ -21372,7 +21372,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1582"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Ritchie(veilingen)",
   "Merk": "Dynapac",
@@ -21488,7 +21488,7 @@
   "Geschatte vervoerskosten (AI)": "1300",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 10.000 + 4,85% daarboven (cap € 3.850) [EU] (Schatting)",
-  "Veiling kosten totaal": "1750"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Werktuigen",
   "Merk": "Caterpillar",
@@ -28011,9 +28011,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4200"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -28040,9 +28040,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Case",
@@ -28069,9 +28069,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "4000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Volvo",
@@ -28098,9 +28098,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "4500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28127,9 +28127,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "11250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "7500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28156,9 +28156,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "12000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "21000"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "16000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Case",
@@ -28185,9 +28185,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3300"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -28214,9 +28214,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "8250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "7500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -28243,8 +28243,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -28272,9 +28272,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "12000"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "7500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -28301,9 +28301,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -28330,9 +28330,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3300"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "CAT",
@@ -28359,9 +28359,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "CAT",
@@ -28388,9 +28388,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "12750"
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
+  "Veiling kosten totaal": "6140"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28417,9 +28417,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "2250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "1400"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "CAT",
@@ -28446,9 +28446,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "16500"
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
+  "Veiling kosten totaal": "7800"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -28475,9 +28475,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "6750"
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "CAT",
@@ -28504,9 +28504,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "10500"
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
+  "Veiling kosten totaal": "5200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -28533,8 +28533,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -28562,8 +28562,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -28591,8 +28591,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "3.00%",
+  "Veiling kosten 2": "3% internet premium (wire transfer) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -28620,8 +28620,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "3.00%",
+  "Veiling kosten 2": "3% internet premium (wire transfer) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -28649,9 +28649,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "2250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28678,9 +28678,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "2700"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Liebherr",
@@ -28707,9 +28707,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3300"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Liebherr",
@@ -28736,9 +28736,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28765,9 +28765,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -28794,9 +28794,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "10500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "1800"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28823,9 +28823,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "6750"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "5000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28852,9 +28852,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "6750"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "5000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -28881,9 +28881,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6800",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28910,9 +28910,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3300"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -28939,9 +28939,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "600"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -28968,9 +28968,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "2250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "1400"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28997,9 +28997,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7800",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -29026,8 +29026,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29055,9 +29055,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7800",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4200"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Volvo",
@@ -29084,9 +29084,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "9750"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "7500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -29113,9 +29113,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "11250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "8000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -29142,8 +29142,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.00%",
+  "Veiling kosten 2": "12% buyer's fee + $50/$125 admin/title fee (wire; +2,95% CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29171,9 +29171,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4200"
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
+  "Veiling kosten totaal": "2000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -29200,8 +29200,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "13.00%",
+  "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven + 3% Proxibid online [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29229,8 +29229,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.00%",
+  "Veiling kosten 2": "12% buyer's fee + $50/$125 admin/title fee (wire; +2,95% CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29258,9 +29258,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "9750"
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
+  "Veiling kosten totaal": "8125"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -29287,8 +29287,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29316,9 +29316,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3750"
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
+  "Veiling kosten totaal": "2250"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Bobcat",
@@ -29345,9 +29345,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "5500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4793"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3195"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -29374,9 +29374,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "7500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "5200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -29403,8 +29403,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29432,8 +29432,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29461,9 +29461,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "600"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -29490,8 +29490,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29519,9 +29519,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "600"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -29548,9 +29548,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1050"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "450"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -29577,9 +29577,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "709"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -29606,9 +29606,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "2000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "",
@@ -29635,8 +29635,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29664,9 +29664,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "11250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "9000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -29693,9 +29693,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "8250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "7000"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -29722,9 +29722,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3800"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -29751,9 +29751,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "700"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "CAT",
@@ -29780,8 +29780,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29809,8 +29809,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29838,8 +29838,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29867,8 +29867,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29896,8 +29896,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29925,8 +29925,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "3.00%",
+  "Veiling kosten 2": "3% internet premium (wire transfer) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29954,8 +29954,8 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
+  "Veiling kosten": "3.00%",
+  "Veiling kosten 2": "3% internet premium (wire transfer) [Proxibid]",
   "Veiling kosten totaal": ""
 },{
   "Platform": "Proxibid (veilingen)",
@@ -29983,9 +29983,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten": "12.50%",
+  "Veiling kosten 2": "Proxibid gemiddelde online koperspremie (wire) [NA] (Schatting)",
+  "Veiling kosten totaal": "4375"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -30012,9 +30012,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "6500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "1600"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -30041,9 +30041,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "7200",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "3400"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -30070,9 +30070,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "8500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "7500"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "6500"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "John Deere",
@@ -30099,9 +30099,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -30128,9 +30128,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9000",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "800"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Komatsu",
@@ -30157,9 +30157,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "9500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Internet buyer premium [NA] (Schatting)",
-  "Veiling kosten totaal": "6000"
+  "Veiling kosten": "10.00%",
+  "Veiling kosten 2": "10% internet buyer's premium (wire; +3,5% bij CC) [Proxibid]",
+  "Veiling kosten totaal": "4000"
 },{
   "Platform": "Euro Auctions (veilingen)",
   "Merk": "",
@@ -40802,7 +40802,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "5500"
+  "Veiling kosten totaal": "6500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Volvo",
@@ -40831,7 +40831,7 @@
   "Geschatte vervoerskosten (AI)": "9000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "315"
+  "Veiling kosten totaal": "3000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -40860,7 +40860,7 @@
   "Geschatte vervoerskosten (AI)": "15000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "12000"
+  "Veiling kosten totaal": "14000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Komatsu",
@@ -40889,7 +40889,7 @@
   "Geschatte vervoerskosten (AI)": "9000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2000"
+  "Veiling kosten totaal": "1600"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Komatsu",
@@ -40947,7 +40947,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "819"
+  "Veiling kosten totaal": "4500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Volvo",
@@ -40976,7 +40976,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "9500"
+  "Veiling kosten totaal": "8000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Volvo",
@@ -41005,7 +41005,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "10500"
+  "Veiling kosten totaal": "8500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -41034,7 +41034,7 @@
   "Geschatte vervoerskosten (AI)": "9800",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1314"
+  "Veiling kosten totaal": "9500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Case",
@@ -41063,7 +41063,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "459"
+  "Veiling kosten totaal": "2400"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -41092,7 +41092,7 @@
   "Geschatte vervoerskosten (AI)": "8500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "198"
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Case",
@@ -41121,7 +41121,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2500"
+  "Veiling kosten totaal": "2200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Case",
@@ -41150,7 +41150,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2500"
+  "Veiling kosten totaal": "3200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Komatsu",
@@ -41179,7 +41179,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten totaal": "3800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -41208,7 +41208,7 @@
   "Geschatte vervoerskosten (AI)": "12000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "6500"
+  "Veiling kosten totaal": "8500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Case",
@@ -41295,7 +41295,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "5500"
+  "Veiling kosten totaal": "5000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -41324,7 +41324,7 @@
   "Geschatte vervoerskosten (AI)": "6000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten totaal": "2800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -41411,7 +41411,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "378"
+  "Veiling kosten totaal": "1500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -41672,7 +41672,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2000"
+  "Veiling kosten totaal": "1800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -41759,7 +41759,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "189"
+  "Veiling kosten totaal": "8500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42078,7 +42078,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "300"
+  "Veiling kosten totaal": "250"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42252,7 +42252,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "6500"
+  "Veiling kosten totaal": "5500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42281,7 +42281,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1000"
+  "Veiling kosten totaal": "400"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42339,7 +42339,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2800"
+  "Veiling kosten totaal": "2000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Liebherr",
@@ -42368,7 +42368,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1400"
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42397,7 +42397,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten totaal": "1800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42426,7 +42426,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3500"
+  "Veiling kosten totaal": "3800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42455,7 +42455,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3500"
+  "Veiling kosten totaal": "3800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42484,7 +42484,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten totaal": "2200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42542,7 +42542,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2800"
+  "Veiling kosten totaal": "2394"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42629,7 +42629,7 @@
   "Geschatte vervoerskosten (AI)": "9000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten totaal": "2500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Volvo",
@@ -42658,7 +42658,7 @@
   "Geschatte vervoerskosten (AI)": "12000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "459"
+  "Veiling kosten totaal": "5500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -42687,7 +42687,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten totaal": "5500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Komatsu",
@@ -42716,7 +42716,7 @@
   "Geschatte vervoerskosten (AI)": "13000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2500"
+  "Veiling kosten totaal": "3000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Komatsu",
@@ -42745,7 +42745,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2500"
+  "Veiling kosten totaal": "2200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42774,7 +42774,7 @@
   "Geschatte vervoerskosten (AI)": "10000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "5500"
+  "Veiling kosten totaal": "6000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42803,7 +42803,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42832,7 +42832,7 @@
   "Geschatte vervoerskosten (AI)": "6500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42890,7 +42890,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -42948,7 +42948,7 @@
   "Geschatte vervoerskosten (AI)": "5500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "800"
+  "Veiling kosten totaal": "500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "",
@@ -43035,7 +43035,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2800"
+  "Veiling kosten totaal": "2500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -43180,7 +43180,7 @@
   "Geschatte vervoerskosten (AI)": "6000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3800"
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -43267,7 +43267,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "4000"
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Case",
@@ -43412,7 +43412,7 @@
   "Geschatte vervoerskosten (AI)": "8500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3500"
+  "Veiling kosten totaal": "2500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "",
@@ -43470,7 +43470,7 @@
   "Geschatte vervoerskosten (AI)": "6000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2000"
+  "Veiling kosten totaal": "1800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "",
@@ -43586,7 +43586,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3500"
+  "Veiling kosten totaal": "3800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -43644,7 +43644,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3500"
+  "Veiling kosten totaal": "3200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -43673,7 +43673,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1000"
+  "Veiling kosten totaal": "600"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "",
@@ -43731,7 +43731,7 @@
   "Geschatte vervoerskosten (AI)": "8000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten totaal": "3200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -43760,7 +43760,7 @@
   "Geschatte vervoerskosten (AI)": "6000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "800"
+  "Veiling kosten totaal": "500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -43789,7 +43789,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1000"
+  "Veiling kosten totaal": "500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -43818,7 +43818,7 @@
   "Geschatte vervoerskosten (AI)": "5000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "600"
+  "Veiling kosten totaal": "450"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -43847,7 +43847,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten totaal": "1600"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -43876,7 +43876,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "5500"
+  "Veiling kosten totaal": "5200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -44137,7 +44137,7 @@
   "Geschatte vervoerskosten (AI)": "6000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "4200"
+  "Veiling kosten totaal": "4000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "JCB",
@@ -44166,7 +44166,7 @@
   "Geschatte vervoerskosten (AI)": "6500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2200"
+  "Veiling kosten totaal": "1800"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "",
@@ -44224,7 +44224,7 @@
   "Geschatte vervoerskosten (AI)": "6500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "8500"
+  "Veiling kosten totaal": "8000"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -44253,7 +44253,7 @@
   "Geschatte vervoerskosten (AI)": "9500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "8000"
+  "Veiling kosten totaal": "9500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -44282,7 +44282,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "7000"
+  "Veiling kosten totaal": "7500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -44340,7 +44340,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3200"
+  "Veiling kosten totaal": "3500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Komatsu",
@@ -44369,7 +44369,7 @@
   "Geschatte vervoerskosten (AI)": "6500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "2200"
+  "Veiling kosten totaal": "2500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -44398,7 +44398,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten totaal": "1500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Caterpillar",
@@ -44427,7 +44427,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "1000"
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "",
@@ -44514,7 +44514,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "5500"
+  "Veiling kosten totaal": "6500"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -44543,7 +44543,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten totaal": "3200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "Case",
@@ -44601,7 +44601,7 @@
   "Geschatte vervoerskosten (AI)": "5500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "Buyer fee [NA] (Schatting)",
-  "Veiling kosten totaal": "800"
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Auction Time (veilingen)",
   "Merk": "John Deere",
@@ -44746,7 +44746,7 @@
   "Geschatte vervoerskosten (AI)": "4000",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "1757"
+  "Veiling kosten totaal": "1760"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -44891,7 +44891,7 @@
   "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "977"
+  "Veiling kosten totaal": "980"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -44920,7 +44920,7 @@
   "Geschatte vervoerskosten (AI)": "6500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "587"
+  "Veiling kosten totaal": "590"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -44978,7 +44978,7 @@
   "Geschatte vervoerskosten (AI)": "5500",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "590"
+  "Veiling kosten totaal": "1520"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45007,7 +45007,7 @@
   "Geschatte vervoerskosten (AI)": "8500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "270"
+  "Veiling kosten totaal": "2030"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45036,7 +45036,7 @@
   "Geschatte vervoerskosten (AI)": "9000",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "889"
+  "Veiling kosten totaal": "3000"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45065,7 +45065,7 @@
   "Geschatte vervoerskosten (AI)": "4000",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "626"
+  "Veiling kosten totaal": "1250"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45123,7 +45123,7 @@
   "Geschatte vervoerskosten (AI)": "3500",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "485"
+  "Veiling kosten totaal": "820"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45152,7 +45152,7 @@
   "Geschatte vervoerskosten (AI)": "7500",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "1064"
+  "Veiling kosten totaal": "3790"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45210,7 +45210,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "889"
+  "Veiling kosten totaal": "2810"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45239,7 +45239,7 @@
   "Geschatte vervoerskosten (AI)": "6000",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "503"
+  "Veiling kosten totaal": "1910"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45268,7 +45268,7 @@
   "Geschatte vervoerskosten (AI)": "3800",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "485"
+  "Veiling kosten totaal": "1130"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45413,7 +45413,7 @@
   "Geschatte vervoerskosten (AI)": "3500",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "485"
+  "Veiling kosten totaal": "820"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45442,7 +45442,7 @@
   "Geschatte vervoerskosten (AI)": "3500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "207"
+  "Veiling kosten totaal": "670"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45471,7 +45471,7 @@
   "Geschatte vervoerskosten (AI)": "5500",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "713"
+  "Veiling kosten totaal": "1520"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45500,7 +45500,7 @@
   "Geschatte vervoerskosten (AI)": "3800",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "538"
+  "Veiling kosten totaal": "1370"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45529,7 +45529,7 @@
   "Geschatte vervoerskosten (AI)": "4000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "820"
+  "Veiling kosten totaal": "740"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45587,7 +45587,7 @@
   "Geschatte vervoerskosten (AI)": "7000",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "1133"
+  "Veiling kosten totaal": "1130"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45674,7 +45674,7 @@
   "Geschatte vervoerskosten (AI)": "5500",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "678"
+  "Veiling kosten totaal": "1640"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45703,7 +45703,7 @@
   "Geschatte vervoerskosten (AI)": "4000",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "520"
+  "Veiling kosten totaal": "1130"
 },{
   "Platform": "Yoder & Frey (veilingen)",
   "Merk": "",
@@ -45732,7 +45732,7 @@
   "Geschatte vervoerskosten (AI)": "3800",
   "Veiling kosten": "3.90%",
   "Veiling kosten 2": "10% eerste $4.500 + 3,9% daarboven [NA] (Schatting)",
-  "Veiling kosten totaal": "450"
+  "Veiling kosten totaal": "898"
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Phatoil",
@@ -45750,14 +45750,14 @@
   "Aantal biedingen": "0",
   "Veiling loopt af op": "2026-12-02T11:29:59+01:00",
   "Laatst bijgewerkt": "2026-12-01",
-  "Feedback": "",
+  "Feedback": "Slecht: Sluit niet aan bij aanbod",
   "Image URL": "https://cdn.globalauctionplatform.com/auctions-2026/ibgi11345/images/92fd54ec-d9e4-45ec-89fc-b512011ab063.jpg?h=800",
   "AI Pick": "Nee",
   "AI Reden": "Veiling sluit niet vandaag",
   "Categorie": "Diverse",
   "AI Ranking": "0",
   "Online Auction": "JA",
-  "Tonen": "Ja",
+  "Tonen": "Nee",
   "Geschatte vervoerskosten (AI)": "",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
@@ -45877,7 +45877,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten totaal": "450"
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Mustang",
@@ -45906,7 +45906,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1350"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "",
@@ -45964,7 +45964,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "750"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Shandong",
@@ -45993,7 +45993,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "900"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Komatsu",
@@ -46022,7 +46022,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Holland",
@@ -46051,7 +46051,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Machpro",
@@ -46080,7 +46080,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1050"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Massey Ferguson",
@@ -46109,7 +46109,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "900"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Mustang",
@@ -46138,7 +46138,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -46167,7 +46167,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2550"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Avant",
@@ -46196,7 +46196,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Fiat Hitachi",
@@ -46225,7 +46225,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Machpro",
@@ -46254,7 +46254,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "750"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "WTS",
@@ -46283,7 +46283,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "900"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -46312,7 +46312,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2250"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Doosan",
@@ -46341,7 +46341,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Machpro",
@@ -46370,7 +46370,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1050"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Samsung",
@@ -46399,7 +46399,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "HJ Power",
@@ -46428,7 +46428,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Captok",
@@ -46457,7 +46457,7 @@
   "Geschatte vervoerskosten (AI)": "1300",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Bobcat",
@@ -46486,7 +46486,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2700"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "HJ Power",
@@ -46515,7 +46515,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Thomas",
@@ -46544,7 +46544,7 @@
   "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1050"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Holland",
@@ -46573,7 +46573,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Case",
@@ -46602,7 +46602,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2250"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Caterpillar",
@@ -46631,7 +46631,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "3750"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Blanche",
@@ -46660,7 +46660,7 @@
   "Geschatte vervoerskosten (AI)": "1000",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "450"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Sdlool",
@@ -46689,7 +46689,7 @@
   "Geschatte vervoerskosten (AI)": "1000",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "525"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Lewis",
@@ -46718,7 +46718,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "600"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -46747,7 +46747,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "7500"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Case",
@@ -46776,7 +46776,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2700"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -46805,7 +46805,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "4200"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Captok",
@@ -46834,7 +46834,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1050"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -46863,7 +46863,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2400"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Bobcat",
@@ -46892,7 +46892,7 @@
   "Geschatte vervoerskosten (AI)": "1300",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2700"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Mustang",
@@ -46921,7 +46921,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2250"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Mustang",
@@ -46950,7 +46950,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "900"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Machpro",
@@ -46979,7 +46979,7 @@
   "Geschatte vervoerskosten (AI)": "1000",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "450"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Caterpillar",
@@ -47008,7 +47008,7 @@
   "Geschatte vervoerskosten (AI)": "2000",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "3300"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Case",
@@ -47037,7 +47037,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Holland",
@@ -47066,7 +47066,7 @@
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1350"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Machpro",
@@ -47095,7 +47095,7 @@
   "Geschatte vervoerskosten (AI)": "1000",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "450"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "HJ Power",
@@ -47124,7 +47124,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Massey Ferguson",
@@ -47153,7 +47153,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "750"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Fiat Hitachi",
@@ -47182,7 +47182,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Bobcat",
@@ -47211,7 +47211,7 @@
   "Geschatte vervoerskosten (AI)": "1300",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2400"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Thomas",
@@ -47356,7 +47356,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "6750"
+  "Veiling kosten totaal": "6300"
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Caterpillar",
@@ -47414,7 +47414,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "6750"
+  "Veiling kosten totaal": "6300"
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Merlo",
@@ -47501,7 +47501,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten totaal": "4800"
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Merlo",
@@ -47530,7 +47530,7 @@
   "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "John Deere",
@@ -47559,7 +47559,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "1200"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Kramer",
@@ -47588,7 +47588,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "5700"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -47617,7 +47617,7 @@
   "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "3300"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Dieci",
@@ -47646,7 +47646,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2700"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -47675,7 +47675,7 @@
   "Geschatte vervoerskosten (AI)": "1700",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "4200"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Massey Ferguson",
@@ -47704,7 +47704,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "5250"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Manitou",
@@ -47733,7 +47733,7 @@
   "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "3600"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Manitou",
@@ -47762,7 +47762,7 @@
   "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -47791,7 +47791,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "4800"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Claas",
@@ -47820,7 +47820,7 @@
   "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "4500"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "JCB",
@@ -50129,14 +50129,14 @@
   "Aantal biedingen": "0",
   "Veiling loopt af op": "2026-12-02T14:20:50+01:00",
   "Laatst bijgewerkt": "2026-12-01",
-  "Feedback": "",
+  "Feedback": "Slecht: Sluit niet aan bij aanbod",
   "Image URL": "https://cdn.globalauctionplatform.com/auctions-2026/srlac10817/images/a6166b5c-061d-410b-bce7-b5060112db07.jpg?h=800",
   "AI Pick": "Nee",
   "AI Reden": "Veiling sluit niet vandaag",
   "Categorie": "Diverse",
   "AI Ranking": "0",
   "Online Auction": "JA",
-  "Tonen": "Ja",
+  "Tonen": "Nee",
   "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
@@ -50169,7 +50169,7 @@
   "Geschatte vervoerskosten (AI)": "2200",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "4800"
+  "Veiling kosten totaal": "4500"
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Caterpillar",
@@ -50198,7 +50198,7 @@
   "Geschatte vervoerskosten (AI)": "2500",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2400"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Liebherr",
@@ -50227,7 +50227,7 @@
   "Geschatte vervoerskosten (AI)": "2000",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "CAT",
@@ -50256,7 +50256,7 @@
   "Geschatte vervoerskosten (AI)": "2000",
   "Veiling kosten": "15.00%",
   "Veiling kosten 2": "Buyer premium [UK] (Schatting)",
-  "Veiling kosten totaal": "2400"
+  "Veiling kosten totaal": ""
 },{
   "Platform": "Bidspotter (veilingen)",
   "Merk": "Caterpillar",
@@ -54490,7 +54490,7 @@
   "Geschatte vervoerskosten (AI)": "4200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% buyer premium (Vast tarief)",
-  "Veiling kosten totaal": "234"
+  "Veiling kosten totaal": "2500"
 },{
   "Platform": "Purple Wave (veilingen)",
   "Merk": "Bobcat",
@@ -54548,7 +54548,7 @@
   "Geschatte vervoerskosten (AI)": "3800",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% buyer premium (Vast tarief)",
-  "Veiling kosten totaal": "495"
+  "Veiling kosten totaal": "1200"
 },{
   "Platform": "Purple Wave (veilingen)",
   "Merk": "Case",
