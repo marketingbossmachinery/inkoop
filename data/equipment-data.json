@@ -3534,7 +3534,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "2200",
+  "Geschatte vervoerskosten (AI)": "2400",
   "Veiling kosten": "12.00%",
   "Veiling kosten 2": "Kopercommissie Retrade (Schatting)",
   "Veiling kosten totaal": "2260"
@@ -4259,7 +4259,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1350",
+  "Geschatte vervoerskosten (AI)": "1400",
   "Veiling kosten": "€429,00",
   "Veiling kosten 2": "Vaste salær DK ~DKK 3.200 (Schatting)",
   "Veiling kosten totaal": "429"
@@ -4346,7 +4346,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "950",
+  "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "€429,00",
   "Veiling kosten 2": "Vaste salær DK ~DKK 3.200 (Schatting)",
   "Veiling kosten totaal": "429"
@@ -4375,7 +4375,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1100",
+  "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "€429,00",
   "Veiling kosten 2": "Vaste salær DK ~DKK 3.200 (Schatting)",
   "Veiling kosten totaal": "429"
@@ -4404,7 +4404,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1100",
+  "Geschatte vervoerskosten (AI)": "1200",
   "Veiling kosten": "€429,00",
   "Veiling kosten 2": "Vaste salær DK ~DKK 3.200 (Schatting)",
   "Veiling kosten totaal": "429"
@@ -4607,7 +4607,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1400",
+  "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
   "Veiling kosten totaal": "396"
@@ -4636,7 +4636,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1400",
+  "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
   "Veiling kosten totaal": "396"
@@ -4694,7 +4694,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1500",
+  "Geschatte vervoerskosten (AI)": "1600",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
   "Veiling kosten totaal": "396"
@@ -4868,7 +4868,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "3500",
+  "Geschatte vervoerskosten (AI)": "3600",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
   "Veiling kosten totaal": "396"
@@ -5303,7 +5303,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1700",
+  "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
   "Veiling kosten totaal": "396"
@@ -5361,7 +5361,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1400",
+  "Geschatte vervoerskosten (AI)": "1500",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
   "Veiling kosten totaal": "396"
@@ -5390,7 +5390,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1600",
+  "Geschatte vervoerskosten (AI)": "1800",
   "Veiling kosten": "€396,00",
   "Veiling kosten 2": "Vaste inropsavgift SE ~SEK 4.500 (Schatting)",
   "Veiling kosten totaal": "396"
@@ -25835,10 +25835,10 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "5800",
+  "Geschatte vervoerskosten (AI)": "6500",
   "Veiling kosten": "12.00%",
   "Veiling kosten 2": "12% buyer's fee + $50/$125 admin/title fee (wire; +2,95% CC) [Proxibid]",
-  "Veiling kosten totaal": "536"
+  "Veiling kosten totaal": "586"
 },{
   "Platform": "Proxibid (veilingen)",
   "Merk": "Caterpillar",
@@ -28764,7 +28764,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "450",
+  "Geschatte vervoerskosten (AI)": "500",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "700"
@@ -29141,7 +29141,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29170,7 +29170,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29199,7 +29199,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29228,7 +29228,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29257,7 +29257,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29286,7 +29286,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29315,7 +29315,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29344,7 +29344,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29373,7 +29373,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29402,7 +29402,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29431,7 +29431,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "350",
+  "Geschatte vervoerskosten (AI)": "400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "230"
@@ -29518,7 +29518,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "750",
+  "Geschatte vervoerskosten (AI)": "550",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "938"
@@ -29579,7 +29579,7 @@
   "Geschatte vervoerskosten (AI)": "550",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
-  "Veiling kosten totaal": "750"
+  "Veiling kosten totaal": "513"
 },{
   "Platform": "Euro Auctions (veilingen)",
   "Merk": "Manitou",
@@ -29608,7 +29608,7 @@
   "Geschatte vervoerskosten (AI)": "550",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
-  "Veiling kosten totaal": "750"
+  "Veiling kosten totaal": "513"
 },{
   "Platform": "Euro Auctions (veilingen)",
   "Merk": "Caterpillar",
@@ -29808,7 +29808,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "600",
+  "Geschatte vervoerskosten (AI)": "550",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "531"
@@ -29924,7 +29924,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "950",
+  "Geschatte vervoerskosten (AI)": "1050",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "625"
@@ -30098,10 +30098,10 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "500",
+  "Geschatte vervoerskosten (AI)": "450",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
-  "Veiling kosten totaal": "250"
+  "Veiling kosten totaal": "450"
 },{
   "Platform": "Euro Auctions (veilingen)",
   "Merk": "Blanche",
@@ -30127,10 +30127,10 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "500",
+  "Geschatte vervoerskosten (AI)": "450",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
-  "Veiling kosten totaal": "250"
+  "Veiling kosten totaal": "450"
 },{
   "Platform": "Euro Auctions (veilingen)",
   "Merk": "Blanche",
@@ -30156,10 +30156,10 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "500",
+  "Geschatte vervoerskosten (AI)": "450",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
-  "Veiling kosten totaal": "250"
+  "Veiling kosten totaal": "450"
 },{
   "Platform": "Euro Auctions (veilingen)",
   "Merk": "Manitou",
@@ -30301,7 +30301,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "950",
+  "Geschatte vervoerskosten (AI)": "900",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "594"
@@ -30446,7 +30446,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "650",
+  "Geschatte vervoerskosten (AI)": "700",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "531"
@@ -30997,7 +30997,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "600",
+  "Geschatte vervoerskosten (AI)": "650",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "450"
@@ -31055,7 +31055,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "850",
+  "Geschatte vervoerskosten (AI)": "800",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "506"
@@ -31954,7 +31954,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "500",
+  "Geschatte vervoerskosten (AI)": "450",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "250"
@@ -31983,7 +31983,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "900",
+  "Geschatte vervoerskosten (AI)": "950",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "525"
@@ -32012,7 +32012,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "850",
+  "Geschatte vervoerskosten (AI)": "750",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "350"
@@ -32186,7 +32186,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "900",
+  "Geschatte vervoerskosten (AI)": "950",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "513"
@@ -32679,7 +32679,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "750",
+  "Geschatte vervoerskosten (AI)": "800",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "506"
@@ -32737,7 +32737,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "750",
+  "Geschatte vervoerskosten (AI)": "800",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "525"
@@ -32795,7 +32795,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "700",
+  "Geschatte vervoerskosten (AI)": "650",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "519"
@@ -32911,7 +32911,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "950",
+  "Geschatte vervoerskosten (AI)": "1000",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "813"
@@ -32940,7 +32940,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "950",
+  "Geschatte vervoerskosten (AI)": "1050",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "663"
@@ -32969,7 +32969,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "950",
+  "Geschatte vervoerskosten (AI)": "1000",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "813"
@@ -33259,7 +33259,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "1050",
+  "Geschatte vervoerskosten (AI)": "1100",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "1000"
@@ -33694,7 +33694,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "600",
+  "Geschatte vervoerskosten (AI)": "550",
   "Veiling kosten": "2.50%",
   "Veiling kosten 2": "10% eerste € 5.000 + 2,5% daarboven [EU] (Schatting)",
   "Veiling kosten totaal": "519"
@@ -61418,7 +61418,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "3600",
+  "Geschatte vervoerskosten (AI)": "3500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% buyer premium (Vast tarief)",
   "Veiling kosten totaal": "324"
@@ -61447,10 +61447,10 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "3400",
+  "Geschatte vervoerskosten (AI)": "3500",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% buyer premium (Vast tarief)",
-  "Veiling kosten totaal": "250"
+  "Veiling kosten totaal": "117"
 },{
   "Platform": "Purple Wave (veilingen)",
   "Merk": "Caterpillar",
@@ -61476,7 +61476,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "3800",
+  "Geschatte vervoerskosten (AI)": "3400",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% buyer premium (Vast tarief)",
   "Veiling kosten totaal": "1485"
@@ -61505,7 +61505,7 @@
   "AI Ranking": "0",
   "Online Auction": "JA",
   "Tonen": "Ja",
-  "Geschatte vervoerskosten (AI)": "3500",
+  "Geschatte vervoerskosten (AI)": "3200",
   "Veiling kosten": "10.00%",
   "Veiling kosten 2": "10% buyer premium (Vast tarief)",
   "Veiling kosten totaal": "477"
