@@ -55,9 +55,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten": "100 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Truck1",
   "Merk": "LIEBHERR",
@@ -229,9 +229,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "5500"
+  "Veiling kosten": "101 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Truck1",
   "Merk": "VOLVO",
@@ -287,9 +287,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2760"
+  "Veiling kosten": "102 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Equippo",
   "Merk": "Hanomag",
@@ -403,9 +403,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3200",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "4560"
+  "Veiling kosten": "103 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Equippo",
   "Merk": "Wirtgen",
@@ -490,9 +490,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "755"
+  "Veiling kosten": "104 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Truck1",
   "Merk": "CATERPILLAR",
@@ -635,9 +635,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "7500"
+  "Veiling kosten": "105 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "VERMEER",
@@ -664,9 +664,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "3750"
+  "Veiling kosten": "106 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "VERMEER",
@@ -693,9 +693,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "3750"
+  "Veiling kosten": "107 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "DITCH",
@@ -722,9 +722,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1300",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten": "108 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Equippo",
   "Merk": "Hyundai",
@@ -838,9 +838,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1514"
+  "Veiling kosten": "109 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Equippo",
   "Merk": "Volvo",
@@ -1273,9 +1273,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "800",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "3348"
+  "Veiling kosten": "110 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Equippo",
   "Merk": "Kubota",
@@ -1447,9 +1447,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "653"
+  "Veiling kosten": "111 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Equippo",
   "Merk": "Bell",
@@ -3535,9 +3535,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2916"
+  "Veiling kosten": "112 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Truck1",
   "Merk": "LIEBHERR",
@@ -3593,9 +3593,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "675"
+  "Veiling kosten": "113 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Mitsubishi",
@@ -3622,9 +3622,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "675"
+  "Veiling kosten": "114 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "IHI",
@@ -3651,9 +3651,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "437"
+  "Veiling kosten": "115 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "BAUMASCHINEN",
@@ -3680,9 +3680,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "116 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -3709,9 +3709,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "11700"
+  "Veiling kosten": "117 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -3738,9 +3738,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "12450"
+  "Veiling kosten": "118 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -3767,9 +3767,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "11550"
+  "Veiling kosten": "119 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -3796,9 +3796,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "11100"
+  "Veiling kosten": "120 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -3825,9 +3825,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "28500"
+  "Veiling kosten": "121 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kleemann",
@@ -3854,9 +3854,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "818"
+  "Veiling kosten": "122 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "HUSQVARNA",
@@ -3883,9 +3883,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "5625"
+  "Veiling kosten": "123 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Merlo",
@@ -3912,9 +3912,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "124 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -3941,9 +3941,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "125 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "XCMG",
@@ -3970,9 +3970,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "126 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Bomag",
@@ -3999,9 +3999,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "3150"
+  "Veiling kosten": "127 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -4028,9 +4028,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2100"
+  "Veiling kosten": "128 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -4057,9 +4057,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "129 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "LiuGong",
@@ -4086,9 +4086,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "130 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hitachi",
@@ -4115,9 +4115,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "131 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Takeuchi",
@@ -4144,9 +4144,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "943"
+  "Veiling kosten": "132 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "TATRA",
@@ -4173,9 +4173,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "133 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kobelco",
@@ -4202,9 +4202,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2773"
+  "Veiling kosten": "134 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kingway",
@@ -4231,9 +4231,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "135 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "New Holland",
@@ -4260,9 +4260,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "136 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -4289,9 +4289,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "137 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -4318,9 +4318,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "390"
+  "Veiling kosten": "138 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -4347,9 +4347,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "4853"
+  "Veiling kosten": "139 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -4376,9 +4376,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "140 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -4405,9 +4405,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "141 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kubota",
@@ -4434,9 +4434,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "142 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -4463,9 +4463,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "735"
+  "Veiling kosten": "143 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -4492,9 +4492,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "375"
+  "Veiling kosten": "144 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "ZTS",
@@ -4521,9 +4521,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "24750"
+  "Veiling kosten": "145 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "METSO",
@@ -4550,9 +4550,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "13950"
+  "Veiling kosten": "146 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Sandvik",
@@ -4579,9 +4579,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "147 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Vögele",
@@ -4608,9 +4608,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "148 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -4637,9 +4637,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "3000"
+  "Veiling kosten": "149 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "IVECO",
@@ -4666,9 +4666,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2085"
+  "Veiling kosten": "150 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hauteng",
@@ -4695,9 +4695,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "4050"
+  "Veiling kosten": "151 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -4724,9 +4724,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "7973"
+  "Veiling kosten": "152 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -4753,9 +4753,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2496"
+  "Veiling kosten": "153 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -4782,9 +4782,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "500"
+  "Veiling kosten": "154 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Belaz",
@@ -4811,9 +4811,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten": "155 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Tana",
@@ -4840,9 +4840,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1260"
+  "Veiling kosten": "156 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Bobcat",
@@ -4869,9 +4869,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1260"
+  "Veiling kosten": "157 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Jining Qingke Machinery",
@@ -4898,9 +4898,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1323"
+  "Veiling kosten": "158 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hitachi",
@@ -4927,9 +4927,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "250"
+  "Veiling kosten": "159 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Fadroma",
@@ -4956,9 +4956,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "160 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "KOMPLET",
@@ -4985,9 +4985,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1386"
+  "Veiling kosten": "161 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Yanmar",
@@ -5014,9 +5014,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "162 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "MAN",
@@ -5043,9 +5043,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "163 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "MB",
@@ -5072,9 +5072,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "164 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "MB",
@@ -5101,9 +5101,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2773"
+  "Veiling kosten": "165 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -5130,9 +5130,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "4950"
+  "Veiling kosten": "166 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -5159,9 +5159,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "167 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -5188,9 +5188,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "563"
+  "Veiling kosten": "168 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "HAUSHERR",
@@ -5217,9 +5217,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2775"
+  "Veiling kosten": "169 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "PUTZMEISTER",
@@ -5246,9 +5246,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2775"
+  "Veiling kosten": "170 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "PUTZMEISTER",
@@ -5275,9 +5275,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "7095"
+  "Veiling kosten": "171 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "MST",
@@ -5304,9 +5304,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "600"
+  "Veiling kosten": "172 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -5333,9 +5333,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1050"
+  "Veiling kosten": "173 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -5362,9 +5362,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "6750"
+  "Veiling kosten": "174 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "DSP",
@@ -5391,9 +5391,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "375"
+  "Veiling kosten": "175 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Infront",
@@ -5420,9 +5420,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2250"
+  "Veiling kosten": "176 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -5449,9 +5449,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "15000"
+  "Veiling kosten": "177 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -5478,9 +5478,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "21000"
+  "Veiling kosten": "178 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -5507,9 +5507,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "4506"
+  "Veiling kosten": "179 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -5536,9 +5536,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "3120"
+  "Veiling kosten": "180 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -5565,9 +5565,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "181 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "New Holland",
@@ -5594,9 +5594,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "182 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "PALAZZANI",
@@ -5623,9 +5623,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "437"
+  "Veiling kosten": "183 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "New Holland",
@@ -5652,9 +5652,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1260"
+  "Veiling kosten": "184 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "New Holland",
@@ -5681,9 +5681,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "185 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "THWAITES",
@@ -5710,9 +5710,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1323"
+  "Veiling kosten": "186 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -5739,9 +5739,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "187 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -5768,9 +5768,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "6450"
+  "Veiling kosten": "188 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -5797,9 +5797,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "11700"
+  "Veiling kosten": "189 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kleemann",
@@ -5826,9 +5826,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "3400",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "10800"
+  "Veiling kosten": "190 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -5855,9 +5855,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "191 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -5884,9 +5884,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1007"
+  "Veiling kosten": "192 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Bomag",
@@ -5913,9 +5913,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1576"
+  "Veiling kosten": "193 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -5942,9 +5942,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1260"
+  "Veiling kosten": "194 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -5971,9 +5971,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "195 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "MB",
@@ -6000,9 +6000,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1260"
+  "Veiling kosten": "196 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -6029,9 +6029,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "437"
+  "Veiling kosten": "197 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Messersi",
@@ -6058,9 +6058,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "437"
+  "Veiling kosten": "198 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "APS",
@@ -6087,9 +6087,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "627"
+  "Veiling kosten": "199 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "APS",
@@ -6116,9 +6116,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "200 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "SCHMIDT",
@@ -6145,9 +6145,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2400"
+  "Veiling kosten": "201 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Vögele",
@@ -6174,9 +6174,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "202 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -6203,9 +6203,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "203 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Liebherr",
@@ -6232,9 +6232,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1040"
+  "Veiling kosten": "204 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -6261,9 +6261,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "205 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Mecalac",
@@ -6290,9 +6290,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "206 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -6319,9 +6319,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "207 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -6348,9 +6348,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "208 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -6377,9 +6377,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "209 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -6406,9 +6406,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "6750"
+  "Veiling kosten": "210 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Dynapac",
@@ -6435,9 +6435,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1500"
+  "Veiling kosten": "211 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "NUOMAN",
@@ -6464,9 +6464,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1133"
+  "Veiling kosten": "212 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JCB",
@@ -6493,9 +6493,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1125"
+  "Veiling kosten": "213 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Sennebogen",
@@ -6522,9 +6522,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1386"
+  "Veiling kosten": "214 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -6551,9 +6551,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1576"
+  "Veiling kosten": "215 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Yanmar",
@@ -6580,9 +6580,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "817"
+  "Veiling kosten": "216 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kubota",
@@ -6609,9 +6609,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "437"
+  "Veiling kosten": "217 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -6638,9 +6638,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "880"
+  "Veiling kosten": "218 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kubota",
@@ -6667,9 +6667,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "219 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "LiuGong",
@@ -6696,9 +6696,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "817"
+  "Veiling kosten": "220 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hitachi",
@@ -6725,9 +6725,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "690"
+  "Veiling kosten": "221 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kobelco",
@@ -6754,9 +6754,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1007"
+  "Veiling kosten": "222 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hitachi",
@@ -6783,9 +6783,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "200"
+  "Veiling kosten": "223 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Schaeff",
@@ -6812,9 +6812,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "943"
+  "Veiling kosten": "224 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hitachi",
@@ -6841,9 +6841,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "880"
+  "Veiling kosten": "225 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Yanmar",
@@ -6870,9 +6870,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "5893"
+  "Veiling kosten": "226 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -6899,9 +6899,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "6933"
+  "Veiling kosten": "227 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Case",
@@ -6928,9 +6928,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "5200"
+  "Veiling kosten": "228 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -6957,9 +6957,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2773"
+  "Veiling kosten": "229 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Volvo",
@@ -6986,9 +6986,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "150"
+  "Veiling kosten": "230 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "HON",
@@ -7015,9 +7015,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "231 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Kubota",
@@ -7044,9 +7044,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1234"
+  "Veiling kosten": "232 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "THOMAS",
@@ -7073,9 +7073,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "310"
+  "Veiling kosten": "233 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "BAUKEMA",
@@ -7102,9 +7102,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "200"
+  "Veiling kosten": "234 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "HON",
@@ -7131,9 +7131,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "235 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -7160,9 +7160,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "200"
+  "Veiling kosten": "236 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "HON",
@@ -7189,9 +7189,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "416"
+  "Veiling kosten": "237 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Dynapac",
@@ -7218,9 +7218,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2445"
+  "Veiling kosten": "238 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hyundai",
@@ -7247,9 +7247,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "239 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "METSO",
@@ -7276,9 +7276,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "240 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hyundai",
@@ -7305,9 +7305,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "241 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Hyundai",
@@ -7334,9 +7334,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "15105"
+  "Veiling kosten": "242 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "VERMEER",
@@ -7363,9 +7363,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2500",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "19200"
+  "Veiling kosten": "243 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "DITCH",
@@ -7392,9 +7392,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "2253"
+  "Veiling kosten": "244 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Takeuchi",
@@ -7421,9 +7421,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "245 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -7450,9 +7450,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "246 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -7479,9 +7479,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "2250",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1893"
+  "Veiling kosten": "247 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Komatsu",
@@ -7508,9 +7508,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "5546"
+  "Veiling kosten": "248 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "New Holland",
@@ -7537,9 +7537,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "500"
+  "Veiling kosten": "249 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JOHN",
@@ -7566,9 +7566,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "753"
+  "Veiling kosten": "250 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "MIVA",
@@ -7595,9 +7595,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "500"
+  "Veiling kosten": "251 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JPC",
@@ -7624,9 +7624,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "500"
+  "Veiling kosten": "252 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "JOHN",
@@ -7653,9 +7653,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "411"
+  "Veiling kosten": "253 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "SKID",
@@ -7682,9 +7682,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1007"
+  "Veiling kosten": "254 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Yanmar",
@@ -7711,9 +7711,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "6240"
+  "Veiling kosten": "255 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "Caterpillar",
@@ -7740,9 +7740,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1836"
+  "Veiling kosten": "256 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "WZ",
@@ -7769,9 +7769,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "1583"
+  "Veiling kosten": "257 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "VHM",
@@ -7798,9 +7798,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "1650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "633"
+  "Veiling kosten": "258 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Veacom (veilingen)",
   "Merk": "VHM",
@@ -7827,9 +7827,9 @@
   "Online Auction": "JA",
   "Tonen": "Ja",
   "Geschatte vervoerskosten (AI)": "650",
-  "Veiling kosten": "15.00%",
-  "Veiling kosten 2": "Opgeld / kopercommissie (Schatting)",
-  "Veiling kosten totaal": "506"
+  "Veiling kosten": "259 Euro",
+  "Veiling kosten 2": "Administratiekosten",
+  "Veiling kosten totaal": "100"
 },{
   "Platform": "Truck1",
   "Merk": "CATERPILLAR",
