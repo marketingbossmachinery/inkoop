@@ -1645,6 +1645,15 @@
             return '';
         }
 
+        function hasComparableVehicles(row) {
+            if (!row || typeof row !== 'object') return false;
+            return Object.keys(row).some(key => {
+                if (!key.toLowerCase().includes('vergelijkbaar')) return false;
+                const val = row[key];
+                return val !== null && val !== undefined && String(val).trim() !== '';
+            });
+        }
+
         function formatEuroAmount(val) {
             if (val === null || val === undefined) return '';
             let raw = String(val).trim();
@@ -2488,6 +2497,14 @@
                         if (numA === null) return 1;  
                         if (numB === null) return -1; 
                         return currentSort.endsWith('asc') ? numA - numB : numB - numA;
+                    }
+                }
+
+                if (currentTab === 'voorraad' && (!currentSort || currentSort === 'default' || currentSort === 'ai-ranking')) {
+                    const hasCompA = hasComparableVehicles(a) ? 1 : 0;
+                    const hasCompB = hasComparableVehicles(b) ? 1 : 0;
+                    if (hasCompA !== hasCompB) {
+                        return hasCompB - hasCompA;
                     }
                 }
 
