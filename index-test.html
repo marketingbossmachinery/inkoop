@@ -1078,10 +1078,24 @@
             width: 100%;
         }
 
+        .card-price-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
         .card-price {
             font-size: 18px;
             font-weight: 900;
             text-align: left;
+        }
+
+        .card-total-price {
+            margin-top: 2px;
+            font-size: 11px;
+            font-weight: normal;
+            color: var(--text-light);
+            line-height: 1.2;
         }
 
         .old-price {
@@ -1666,6 +1680,24 @@
                 }
             }
             return raw.startsWith('€') ? raw : '€' + raw;
+        }
+
+        function parseEurAmountExact(val) {
+            if (val === null || val === undefined) return 0;
+            if (typeof val === 'number') return isNaN(val) ? 0 : val;
+            let s = String(val).trim();
+            if (!s || /aanvraag|bod|n\.o\.t\.k/i.test(s)) return 0;
+
+            s = s.replace(/[€\s]/g, '');
+            if (s.includes(',') && s.includes('.')) {
+                s = s.replace(/\./g, '').replace(',', '.');
+            } else if (/^\d{1,3}(\.\d{3})+$/.test(s)) {
+                s = s.replace(/\./g, '');
+            } else if (s.includes(',')) {
+                s = s.replace(',', '.');
+            }
+            const n = parseFloat(s.replace(/[^0-9.\-]/g, ''));
+            return isNaN(n) ? 0 : n;
         }
 
         function isAiPickItem(row) {
@@ -2562,6 +2594,20 @@
                     priceHtml = isAuction ? 'Actueel bod' : 'Op aanvraag';
                 }
 
+                let transportCost = row['Geschatte vervoerskosten (AI)'] || row['Transportprijs'] || row['Transport'] || '';
+
+                let totalPriceHtml = '';
+                if (!isOwnStock && isAuction) {
+                    const basePriceNum = parseEurAmountExact(laatstePrijs || eerstePrijs);
+                    if (basePriceNum > 0) {
+                        const transportNum = parseEurAmountExact(transportCost);
+                        const auctionCostRaw = getExactKeyValue(row, ['Veiling kosten totaal', 'Veiling_kosten_totaal', 'Veilingkosten totaal']);
+                        const auctionCostNum = parseEurAmountExact(auctionCostRaw);
+                        const totalEur = Math.round(basePriceNum + transportNum + auctionCostNum);
+                        totalPriceHtml = `<div class="card-total-price">Totaal: €${totalEur.toLocaleString('nl-NL')}</div>`;
+                    }
+                }
+
                 let rawPlatform = row['Platform'] || '';
                 let cleanSource = rawPlatform.replace(/\(veilingen\)/gi, '').trim();
                 let sourceHtml = cleanSource ? `<span class="card-source">${escapeHtml(cleanSource)}</span>` : '';
@@ -2624,7 +2670,6 @@
                     locationHtml = `<div class="card-location">${flagHtml}</div>`;
                 }
 
-                let transportCost = row['Geschatte vervoerskosten (AI)'] || row['Transportprijs'] || row['Transport'] || '';
                 let transportHtml = transportCost ? `<div class="transport-info-box">🚚 <span>${escapeHtml(formatEuroAmount(transportCost))}</span></div>` : '';
 
                 let auctionCostsHtml = (!isOwnStock) ? buildAuctionCostsHtml(row) : '';
@@ -2784,7 +2829,10 @@
                         </div>
                         ${metaInfoHtml}
                         <div class="card-price-box">
-                            <div class="card-price">${priceHtml}</div>
+                            <div class="card-price-wrapper">
+                                <div class="card-price">${priceHtml}</div>
+                                ${totalPriceHtml}
+                            </div>
                             <div class="card-right-meta">
                                 ${sourceHtml}
                             </div>
