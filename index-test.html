@@ -2240,7 +2240,7 @@
             const days = Math.floor(diff / (1000 * 60 * 60 * 24));
             const totalHours = Math.floor(diff / (1000 * 60 * 60)); 
             const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-            const minutes = Math.floor((diff / 1000 / 60) % 60);
+            const minutes = Math.floor((diff / (1000 / 60)) % 60);
             const seconds = Math.floor((diff / 1000) % 60);
             const pad = (n) => String(n).padStart(2, '0');
             
@@ -2368,7 +2368,6 @@
             const rawAa = getExactKeyValue(row, ['Veiling kosten', 'Veiling_kosten', 'Veilingkosten']);
             const rawAb = getExactKeyValue(row, ['Veiling kosten 2', 'Veiling_kosten_2', 'Veilingkosten 2']);
 
-            // Alleen tonen als Kolom AC in de JSON expliciet gevuld is (dus niet leeg: "", null of undefined)
             if (rawAc === null || rawAc === undefined) {
                 return '';
             }
@@ -2380,7 +2379,6 @@
             const aaStr = rawAa !== null && rawAa !== undefined ? String(rawAa).trim() : '';
             const abStr = rawAb !== null && rawAb !== undefined ? String(rawAb).trim() : '';
 
-            // Controleer of expliciet 0 is ingevuld in de JSON
             const numericClean = acStr.replace(/[€\s]/g, '').replace(',', '.');
             const parsedNum = parseFloat(numericClean);
             const isZeroCost = (!isNaN(parsedNum) && parsedNum === 0);
@@ -2612,7 +2610,6 @@
                 let transportCost = row['Geschatte vervoerskosten (AI)'] || row['Transportprijs'] || row['Transport'] || '';
                 let transportHtml = transportCost ? `<div class="transport-info-box">🚚 <span>${escapeHtml(formatEuroAmount(transportCost))}</span></div>` : '';
 
-                // Direct onder de vervoerskosten: Kolom AC (%) met hover pop-up lightbox voor AA & AB
                 let auctionCostsHtml = (!isOwnStock) ? buildAuctionCostsHtml(row) : '';
 
                 let sellerName = row['Verkopende partij'] || row['Verkoper'] || row['seller'] || '';
@@ -2724,7 +2721,17 @@
                     `<button class="restore-card-btn" onclick="restoreCard(event, '${escapeHtml(uniqueId)}')" title="Herstel">&#x2715;</button>` : 
                     `<button class="hide-card-btn" onclick="hideCard(event, '${escapeHtml(uniqueId)}')" title="Verberg">&#x2715;</button>`;
 
-                const aiReasonHtml = (isAiPick && aiReason) ? `<div class="ai-reason-box">🤖 <strong>AI Advies:</strong> ${escapeHtml(aiReason)}</div>` : '';
+                const stockAiPriceReason = isOwnStock
+                    ? String(getExactKeyValue(row, ['AI Prijs', 'AI-Prijs', 'AIPrijs', 'AI Reden', 'AI-Reden', 'AIReden']) || '').trim()
+                    : '';
+                const showStockAiBox = isOwnStock &&
+                    stockAiPriceReason !== '' &&
+                    !stockAiPriceReason.toLowerCase().startsWith('onvoldoende vergelijkdata') &&
+                    !stockAiPriceReason.toLowerCase().startsWith('js-voorselectie');
+
+                const aiReasonHtml = showStockAiBox
+                    ? `<div class="ai-reason-box">🤖 <strong>AI Prijsadvies:</strong> ${escapeHtml(stockAiPriceReason)}</div>`
+                    : ((isAiPick && aiReason) ? `<div class="ai-reason-box">🤖 <strong>AI Advies:</strong> ${escapeHtml(aiReason)}</div>` : '');
                 
                 let titleHtml = escapeHtml(fullTitle);
 
